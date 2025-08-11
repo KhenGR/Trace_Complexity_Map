@@ -16,7 +16,7 @@ number_of_unique_IDs =1024 # true for both traces in this example. adjust accord
 group_points = [] #This will save the results.
 
 #Generate main complexity results for cns trace
-trace_c_dic = get_trace_complexity(cns, number_of_unique_IDs=number_of_unique_IDs,comp_types='Main')
+trace_c_dic = get_trace_complexity(trace=cns, number_of_unique_IDs=number_of_unique_IDs,comp_types='Main')
 #print(trace_c_dic) to see all parts.
 x, y = trace_c_dic['temporal'], trace_c_dic['non_temporal']
 tot = int(100 * x * y)
