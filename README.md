@@ -40,3 +40,8 @@ It's fields are e.g.,:
  'pair_entropy': 1}
 ```
 Further documentations is inline with the code.
+
+### Result
+After running main the resulting figure should be the following:
+
+![img](compMapHPC.png)

@@ -60,5 +60,6 @@ fig.update_layout(
 
 for index in range(len(fig.data)):
     fig.data[index].marker.size= math.sqrt(fig.data[index].marker.size)*marker_size_factor
+#fig.write_image("compMapHPC.png")
 
 fig.show()
